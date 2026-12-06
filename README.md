@@ -22,7 +22,7 @@ The circuit is designed in LTspice as shown in the record.
 Observation / Output
 
 
-<img width="1600" height="789" alt="7 1" src="https://github.com/user-attachments/assets/86e1d050-c508-4497-9235-12e65904c86d" />
+<img width="758" height="682" alt="7ED" src="https://github.com/user-attachments/assets/b29dacfc-5660-4154-a478-1b449bac9ff4" />
 
 
 
