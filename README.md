@@ -14,11 +14,15 @@ Procedure
 Circuit Diagram
 
 
+<img width="1093" height="657" alt="Screenshot 2026-12-06 231516" src="https://github.com/user-attachments/assets/6ae7eb17-c01f-47d8-b42a-ee439fde659b" />
 
 
 
 The circuit is designed in LTspice as shown in the record.
 Observation / Output
+
+
+<img width="1600" height="789" alt="7 1" src="https://github.com/user-attachments/assets/86e1d050-c508-4497-9235-12e65904c86d" />
 
 
 
